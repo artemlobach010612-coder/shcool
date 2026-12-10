@@ -1,0 +1,17 @@
+body{
+    background-image: url(orig.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center{
+    width: 1340px;
+    height: 872px;
+    background-color: #F0DBBF;
+    border-radius: 30px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #FFFFFF;
+}

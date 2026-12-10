@@ -1,0 +1,50 @@
+body{
+     background-image: url('K9d6hlinLS5LnM7A6uHWaBtm_8jySfKc5-4nidch0wHiJ0IPs6BGYNZJ3dBkZC-DcGZTndgMImMxpUoQ7BmpAMAL.jpg');
+     background-repeat: no-repeat;
+     background-position: center center;
+     background-size: cover;
+}
+.otstyp{
+     transform: scale(0.9);
+     transform-origin: center center;
+     padding: 5px;
+     border-radius: 15px;
+    background-color: #ffdead;
+    color: #fffbee;
+}
+.glav{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+#fon{
+    width: 50px;
+}
+h1{
+    font-size: 50px;
+}
+p{
+    font-size: 35px;
+    font-weight: 200;
+}
+b{
+    font-weight: 700;
+}
+a{
+    display: block;
+    color: #8a877f;
+    font-size: 30px;
+}
+#zep{
+    width: 250px;
+    height: 250px;
+}
+#s{
+    height: 250px;
+}
+#not{
+    height: 250px;
+}
+.team1{
+    height: 250px;
+}
