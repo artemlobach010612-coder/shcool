@@ -30,7 +30,23 @@ header{
 }
 h1{
     color: #FFFFFF;
-    font-weight: 700px;
     font-size: 72px;
     margin: 0px 49px;
+    font-weight: 700;
+}
+main div{
+    margin: 42px 0px;
+    display: flex;
+    align-items: center;
+}
+main div img{
+    width: 148px;
+    margin: 0px;
+}
+a{
+    font-weight: 700;
+    color: #9A2618;
+    font-size: 72px;
+    margin: 0px;
+    text-decoration: none;
 }
