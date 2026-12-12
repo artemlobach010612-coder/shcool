@@ -32,3 +32,26 @@ h1{
     font-weight: 700;
     color: #0E75A9;
 }
+.heading{
+    display: flex;
+    justify-content: center;
+}
+.lesson1{
+    width: 1212px;
+    height: 188px;
+    border-radius: 30px;
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)),
+    url(RkMhcNRxK9g3E8Mp3geQo5Am52L6dsDsmfsQ2O6b9LRt6AnBT3nkbfAQWRyTtt0exKegkl32vOQYOxQ5LLEW9aHP.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 64px;
+    padding-left: 38px;
+    padding-top: 36px;
+}
+p{
+    font-size: 36px;
+    font-weight: 3px;
+    margin: 0px;
+    color: #FFFFFF;
+}
