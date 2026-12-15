@@ -3,6 +3,7 @@ body{
     font-optical-sizing: auto;
     font-style: normal;
     background-image: url(orig.jpg);
+    background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     display: flex;
