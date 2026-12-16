@@ -65,6 +65,9 @@ h1{
     background-color: #87BDD8;
     margin-left: 32px;
     padding-left: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 #a{
     border-radius: 30px;
@@ -74,4 +77,20 @@ h1{
 }
 .white{
     display: flex;
+}
+.info2{
+    width: 667px;
+    height: 312px;
+    border-radius: 30px;
+    background-color: #87BDD8;
+    margin-left: 32px;
+    padding-left: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#b{
+    width: 312px;
+    height: 312px;
+    margin-left: 154px;
 }
