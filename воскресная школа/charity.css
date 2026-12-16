@@ -111,3 +111,17 @@ h1{
     height: 396px;
     margin-left: 114px;
 }
+.info4{
+    width: 667px;
+    height: 230px;
+    border-radius: 30px;
+    background-color: #87BDD8;
+    margin-left: 32px;
+    padding-left: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#d{
+    margin-left: 113px;
+}
