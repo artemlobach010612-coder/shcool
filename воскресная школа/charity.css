@@ -57,6 +57,7 @@ h1{
 .heading{
     display: flex;
     justify-content: center;
+    text-align: center;
 }
 .info1{
     width: 667px;
@@ -93,4 +94,20 @@ h1{
     width: 312px;
     height: 312px;
     margin-left: 154px;
+}
+.info3{
+    width: 667px;
+    height: 396px;
+    border-radius: 30px;
+    background-color: #87BDD8;
+    margin-left: 32px;
+    padding-left: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#c{
+    width: 396px;
+    height: 396px;
+    margin-left: 114px;
 }
