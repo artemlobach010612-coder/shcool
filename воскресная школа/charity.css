@@ -142,3 +142,7 @@ h1{
     height: 250px;
     margin-left: 114px;
 }
+.inblok{
+    display: inline-block;
+    width: 1172px;
+}
